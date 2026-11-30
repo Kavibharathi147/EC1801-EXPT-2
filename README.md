@@ -5,7 +5,7 @@ To design, implement, and verify the functionality of basic AND, OR, and NOT log
 # Software Required
 •	Synopsys VCS
 •	Synopsys DVE
-•	Linux Terminal
+•	Linux Terminal 
 •	Verilog HDL
 # Boolean Function
 The basic logic gates realize the following Boolean functions:
